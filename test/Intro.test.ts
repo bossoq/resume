@@ -1,3 +1,4 @@
+import { describe, expect, test } from "vitest"
 import Intro from "../src/Intro.svelte"
 import { render } from "@testing-library/svelte"
 

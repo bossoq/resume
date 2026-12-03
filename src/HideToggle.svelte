@@ -1,24 +1,26 @@
 <script lang="ts">
-  let hide = false
+  let hide = $state(false)
 
-  function hideToggle(e: Event) {
+  function hideToggle(e: MouseEvent) {
     hide = !hide
-    const el = e.target as HTMLInputElement
-    const parentEl = el.parentNode as HTMLInputElement
+    const el = e.currentTarget as HTMLElement
+    const parentEl = el.parentElement
 
     if (hide) {
-      parentEl.classList.add("web-only", "text-gray-300")
+      parentEl?.classList.add("web-only", "text-gray-300")
     } else {
-      parentEl.classList.remove("web-only", "text-gray-300")
+      parentEl?.classList.remove("web-only", "text-gray-300")
     }
   }
 </script>
 
-<button class="hide-toggle web-only" on:click={hideToggle}
+<button class="hide-toggle web-only" onclick={hideToggle}
   >{hide ? "[Show]" : "[Hide]"}</button
 >
 
-<style>
+<style lang="postcss">
+  @reference "./app.css";
+
   .hide-toggle {
     @apply text-gray-700 underline;
   }

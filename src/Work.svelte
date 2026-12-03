@@ -1,18 +1,28 @@
 <script lang="ts">
   import HideToggle from "./HideToggle.svelte"
 
-  export let position: string = ""
-  export let company: string = ""
-  export let url: string = ""
-  export let years: string[] = []
-  export let details: string[] = []
+  interface Props {
+    position?: string
+    company?: string
+    url?: string
+    years?: string[]
+    details?: string[]
+  }
+
+  let {
+    position = "",
+    company = "",
+    url = "",
+    years = [],
+    details = [],
+  }: Props = $props()
 </script>
 
 <div class="work-experience">
   <HideToggle />
   <div class="flex font-bold mb-2 print:mb-1">
     <div class="flex-1 text-left">{position}</div>
-    <div class="flex-0">
+    <div class="flex-initial">
       <a href={url} target="_blank" rel="noreferrer">{company}</a>
     </div>
     <div class="flex-1 text-right">{years.join("-")}</div>
@@ -27,7 +37,9 @@
   </ul>
 </div>
 
-<style>
+<style lang="postcss">
+  @reference "./app.css";
+
   .work-experience {
     @apply my-4;
   }
