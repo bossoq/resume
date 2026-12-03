@@ -1,12 +1,25 @@
 <script lang="ts">
-  export let name: string = "Foo"
-  export let nickname: string = ""
-  export let phone: string = ""
-  export let email: string = ""
-  export let github: string = ""
-  export let linkedin: string = ""
-  export let location: string = ""
-  export let website: string = ""
+  interface Props {
+    name?: string
+    nickname?: string
+    phone?: string
+    email?: string
+    github?: string
+    linkedin?: string
+    location?: string
+    website?: string
+  }
+
+  let {
+    name = "Foo",
+    nickname = "",
+    phone = "",
+    email = "",
+    github = "",
+    linkedin = "",
+    location = "",
+    website = "",
+  }: Props = $props()
 </script>
 
 <div
@@ -48,7 +61,7 @@
   </div>
 </div>
 
-<style>
+<style lang="postcss">
   a {
     text-decoration: underline;
   }

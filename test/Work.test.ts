@@ -1,3 +1,4 @@
+import { describe, expect, test } from "vitest"
 import Work from "../src/Work.svelte"
 import { render } from "@testing-library/svelte"
 
@@ -13,7 +14,7 @@ describe("Work Component", () => {
       position: "Web Developer",
       company: "My Company",
       url: "https://example.com",
-      years: [2019, 2021],
+      years: ["2019", "2021"],
       details: ["Developed A", "Lead team B"],
     })
 
