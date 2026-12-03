@@ -29,3 +29,11 @@ describe("Intro Component", () => {
     expect(getByText("example.com")).toBeInTheDocument()
   })
 })
+
+describe("Intro phone", () => {
+  test("it omits the phone link when no phone is given", () => {
+    const { container } = render(Intro, { name: "John Doe" })
+
+    expect(container.querySelector('a[href^="tel:"]')).toBeNull()
+  })
+})
