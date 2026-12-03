@@ -22,7 +22,7 @@ export const technologies = [
   {
     section: "Frameworks:",
     details:
-      "Pandas, Numpy, Mathplotlib, ReactJS, NextJS, SvelteJS, TailwindCSS",
+      "Pandas, Numpy, Matplotlib, ReactJS, NextJS, SvelteJS, TailwindCSS",
   },
   {
     section: "Tools:",
@@ -55,7 +55,7 @@ export const workExperiences = [
     details: [
       "Develop and maintain programs for internal reporting teams",
       "Build and modify the system applications to ensure that applications up to date",
-      "Production deploymentand standby to support users",
+      "Production deployment and standby to support users",
       "Support UAT and testing system with users and find the best solution if needed",
     ],
   },
@@ -94,7 +94,7 @@ export const projects = [
   {
     name: "ODD แ OUT",
     details:
-      "Web-based game that allows users to find แ amongs เ (Odd one out) using Sveltekit, TailwindCSS and KonvaJS",
+      "Web-based game that allows users to find แ among เ (Odd one out) using Sveltekit, TailwindCSS and KonvaJS",
     url: "odd-aer-out.bossoq.live",
   },
   {
@@ -177,7 +177,7 @@ export const activities = [
     name: "Young Financial Start 2016",
     details: [
       "25-finalist from SET Investment Start: Develop and present investment plan including stock valuation, portfolio optimization and economic analysis",
-      "25-finalist from Muang Thai Life Assurance: Optimize policies in customer's portfolio give specific needs and barriers",
+      "25-finalist from Muang Thai Life Assurance: Optimize policies in customer's portfolio given specific needs and barriers",
       "50-finalist from TFEX: Succeed in Single License and Derivative License examinations",
     ],
   },
@@ -185,7 +185,7 @@ export const activities = [
     prize: "First Prize Winner and Creative Award",
     name: "DSG Marketing Plan Contest 2015",
     details: [
-      "Develop marketing plan for Cetainty, adult diapers, to take on The Digital Era",
+      "Develop marketing plan for Certainty, adult diapers, to take on The Digital Era",
     ],
   },
 ];

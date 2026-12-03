@@ -28,7 +28,7 @@
 {/if}
 
 <header
-  class="web-only text-center p-4 sm:p-6 bg-emerald-400 text-white w-screen"
+  class="web-only text-center p-4 sm:p-6 bg-emerald-400 text-white w-full"
 >
   <h1 class="text-4xl">Resumette</h1>
   <h3>
@@ -121,7 +121,7 @@
 
   <section>
     <HideToggle />
-    <h2 class="text-2xl print:text-4xl uppercase text-left">Assesment Courses and Training</h2>
+    <h2 class="text-2xl print:text-4xl uppercase text-left">Assessment Courses and Training</h2>
     <hr />
 
     <ul class="text-left list-disc pl-8">
