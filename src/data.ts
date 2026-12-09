@@ -118,22 +118,15 @@ export const projects = [
     url: "github.com/bossoq/gwm2MQTT",
   },
   {
+    name: "Spinner",
+    details: "Web-based spinner using SvelteKit, TailwindCSS, and TypeScript",
+    url: "spinner.bossoq.live",
+  },
+  {
     name: "ODD แ OUT",
     details:
       "Web game to find แ among เ (Odd one out) using SvelteKit, TailwindCSS and KonvaJS",
     url: "odd-aer-out.bossoq.live",
-  },
-  {
-    name: "Siew Word",
-    details:
-      "Siew Word generator using NLP & machine learning (Python) with a ReactJS front-end",
-    url: "siewword.bossoq.live",
-  },
-  {
-    name: "Market Return Statistics",
-    details:
-      "SET Market Return & Government Bond Yield Calculator using ReactJS",
-    url: "mktreturn.bossoq.live",
   },
 ];
 
