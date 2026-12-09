@@ -17,17 +17,17 @@ export const technologies = [
   {
     section: "Languages:",
     details:
-      "Python (strong), SQL (strong), TypeScript/JavaScript, Node.js, VBA/Macro",
+      "Rust, Python (strong), SQL (strong), TypeScript/JavaScript, C++ (ESP32), VBA/Macro",
   },
   {
     section: "Frameworks:",
     details:
-      "Pandas, Numpy, Matplotlib, ReactJS, NextJS, SvelteJS, TailwindCSS",
+      "Axum, Tokio, SQLx, SvelteKit, TailwindCSS, ReactJS, NextJS, Prisma, Pandas, Numpy",
   },
   {
     section: "Tools:",
     details:
-      "Git, Docker, Selenium, Zsh, Vercel, CloudFlare Pages, GitHub Actions",
+      "Git, Docker, PostgreSQL, Redis, GitHub Actions, Cloudflare, Vercel, Proxmox, Linux",
   },
   {
     section: "Typing:",
@@ -48,15 +48,15 @@ export const educations = [
 
 export const workExperiences = [
   {
-    position: "Developer",
+    position: "Operations Support Lead",
     company: "Kasikorn Line",
     url: "https://www.linebk.com/",
     years: ["Dec 2021", "current"],
     details: [
-      "Develop and maintain programs for internal reporting teams",
-      "Build and modify the system applications to ensure that applications up to date",
-      "Production deployment and standby to support users",
-      "Support UAT and testing system with users and find the best solution if needed",
+      "Lead operations support: production deployments, standby support for users, and UAT with business teams",
+      "Built a telesales call-center platform with real-time lead dispatch, campaign scripting and live supervisor dashboards using Rust (Axum), SvelteKit, PostgreSQL and Redis",
+      "Built an interface spec tool to version and export database interface specs as PDF/Excel using SvelteKit",
+      "Develop and maintain programs for internal reporting teams and keep system applications up to date",
     ],
   },
   {
@@ -87,9 +87,34 @@ export const workExperiences = [
 
 export const projects = [
   {
-    name: "Spinner",
-    details: "Web-based spinner using Sveltekit, TailwindCSS, and TypeScript",
-    url: "spinner.bossoq.live",
+    name: "Supapanya",
+    details:
+      "Tutoring school platform with CMS, HLS video-on-demand and online classrooms using SvelteKit",
+    url: "supapanya.com",
+  },
+  {
+    name: "Ads Monitor",
+    details:
+      "Rust dashboard monitoring ads and custom audiences across OpenAI, Meta, Google, TikTok and LINE",
+    url: "github.com/picturous/ads-monitor",
+  },
+  {
+    name: "AutoHLS",
+    details:
+      "Converts recordings to adaptive HLS with ffmpeg + NVENC (TypeScript)",
+    url: "github.com/bossoq/auto-convert-to-hls",
+  },
+  {
+    name: "Mhi2MQTT",
+    details:
+      "ESP32 firmware to control Mitsubishi Heavy Industries A/C from Home Assistant",
+    url: "github.com/bossoq/mhi2MQTT",
+  },
+  {
+    name: "gwm2MQTT",
+    details:
+      "Rust bridge from GWM vehicle telemetry and commands to Home Assistant",
+    url: "github.com/bossoq/gwm2MQTT",
   },
   {
     name: "ODD แ OUT",
@@ -100,37 +125,14 @@ export const projects = [
   {
     name: "Siew Word",
     details:
-      "Siew Word generator using NLP & machine learning (Python) and serve front-end using ReactJS",
+      "Siew Word generator using NLP & machine learning (Python) with a ReactJS front-end",
     url: "siewword.bossoq.live",
-  },
-  {
-    name: "Sniffsbot (Twitch)",
-    details: "Twitch bot for Sniffslive (Thai Vtuber) using TwitchIO and Ably",
-    url: "github.com/Ponny035/SniffsLiveTwitchBot",
-  },
-  {
-    name: "Sniffsbot (Discord)",
-    details:
-      "Discord bot for Sniffslive (Thai Vtuber) using Discord.js and Ably",
-    url: "github.com/bossoq/SniffsbotDiscord",
-  },
-  {
-    name: "Sniffsbot (Webfeed)",
-    details:
-      "Webfeed/Dashboard for Sniffslive (Thai Vtuber) using NextJS and Ably",
-    url: "github.com/bossoq/SniffsbotWebfeed",
   },
   {
     name: "Market Return Statistics",
     details:
       "SET Market Return & Government Bond Yield Calculator using ReactJS",
     url: "mktreturn.bossoq.live",
-  },
-  {
-    name: "Supapanya",
-    details:
-      "Website for online tutoring school using NextJS and Jitsi meeting system",
-    url: "supapanya.com",
   },
 ];
 
