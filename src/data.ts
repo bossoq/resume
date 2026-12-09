@@ -17,7 +17,7 @@ export const technologies = [
   {
     section: "Languages:",
     details:
-      "Rust, Python (strong), SQL (strong), TypeScript/JavaScript, C++ (ESP32), VBA/Macro",
+      "Rust (strong), Python (strong), SQL (strong), TypeScript/JavaScript, C++ (ESP32), VBA/Macro",
   },
   {
     section: "Frameworks:",
@@ -54,6 +54,7 @@ export const workExperiences = [
     years: ["Dec 2021", "current"],
     details: [
       "Lead operations support: production deployments, standby support for users, and UAT with business teams",
+      "Perform financial reconciliation and prepare regulatory reports for the Bank of Thailand (BOT) and National Credit Bureau (NCB)",
       "Built a telesales call-center platform with real-time lead dispatch, campaign scripting and live supervisor dashboards using Rust (Axum), SvelteKit, PostgreSQL and Redis",
       "Built an interface spec tool to version and export database interface specs as PDF/Excel using SvelteKit",
       "Develop and maintain programs for internal reporting teams and keep system applications up to date",
@@ -119,7 +120,7 @@ export const projects = [
   {
     name: "ODD แ OUT",
     details:
-      "Web-based game that allows users to find แ among เ (Odd one out) using Sveltekit, TailwindCSS and KonvaJS",
+      "Web game to find แ among เ (Odd one out) using SvelteKit, TailwindCSS and KonvaJS",
     url: "odd-aer-out.bossoq.live",
   },
   {
