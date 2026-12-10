@@ -910,10 +910,10 @@ svelte-check@^4.7.9:
     picocolors "^1.0.0"
     sade "^1.7.4"
 
-svelte@^5.60.0:
-  version "5.60.0"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.0.tgz#6a3de3c37e50bb1ebc74c2778a0f40ed6f1759c0"
-  integrity sha512-bDTfmx+ShVS/q+spRLZ5DEHGzdOivIMlWzapnDO/SonFmL5QhRPhs6E/RsnkIyjLYwFCctXlre0uFLFUQGoKmQ==
+svelte@^5.60.2:
+  version "5.60.2"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.2.tgz#82e6753497fa8c24f3bb8ce58295e78418b51b80"
+  integrity sha512-AlsscDbX17QNh1MV4ZO/7a8XpjDrWTDX8Wv3QjHzFATvC7NL+z/PRvu0poBAkVZe8dvpvieGBqcJio7aopkh0A==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
